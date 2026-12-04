@@ -1,0 +1,36 @@
+{
+  "archive_sha256": "f5421d303e8f3f1303ab37a91dd0b2d3e2eb20864c9a0533cd2a6feb4e964dfe",
+  "artifact_id": "15806964519",
+  "asset_inventory": [
+    {
+      "name": "lambda.zip",
+      "sha256": "2207b27333212a1e958c364d709e0365fc98712ce79ecb96ac2ea3486b91435f",
+      "size": 207
+    }
+  ],
+  "attestation_digest": "sha256:6b8741968fa3efa41d3279b3cb4b04df59af41654dce0bdb5a2e67409e240408",
+  "authorized": true,
+  "base_ref": "refs/heads/main",
+  "base_repository_id": "1482993218",
+  "bundle_path": "lambda.zip",
+  "bundle_sha256": "2207b27333212a1e958c364d709e0365fc98712ce79ecb96ac2ea3486b91435f",
+  "final_head_sha": "5c94537e3865119c2849884d412566d59fa34123",
+  "head_ref": "refs/heads/issue868-synthetic-fixture",
+  "head_repository_id": "1482993218",
+  "identity_schema": "repo-init-stage/v1",
+  "inventory_digest": "sha256:55669be529082ea9ae1fcb97f4d4036f122b9c644cc1f8198e3a4619d004c503",
+  "mode": "candidate",
+  "producer_attempt": "1",
+  "producer_check_run_id": "144811789202",
+  "producer_run_id": "47264505530",
+  "producer_workflow": ".github/workflows/fixture-producer.yml",
+  "producer_workflow_id": "440449683",
+  "pull_request": "868",
+  "release_packages": [
+    "fixture"
+  ],
+  "release_version": "v0.0.1",
+  "repository_id": "1482993218",
+  "source_sha": "5c94537e3865119c2849884d412566d59fa34123",
+  "target": "synthetic-local-markers-only"
+}
